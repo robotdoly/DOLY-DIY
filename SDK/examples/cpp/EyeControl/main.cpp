@@ -1,13 +1,3 @@
-/**
- * @example EyeControl/main.cpp
- * @brief EyeControl display and content example.
- *
- * Demonstrates:
- * - Initializing EyeControl
- * - Loading and displaying visual content
- * - Handling eye-related events
- */
-
 #include <chrono>
 #include <thread>
 #include <spdlog/spdlog.h>
@@ -90,7 +80,7 @@ int main() {
 	}
 
 	// Set eye position, scale iris, and set bottom lid position
-	EyeControl::setPosition(EyeSide::BOTH, 120, 120, 1.2, 1.2, 0, 180);
+	EyeControl::setIrisPosition(EyeSide::BOTH, 120, 120, 1.2, 1.2, 0, 180);
 
 	// Read iris position 
 	int16_t x, y;
