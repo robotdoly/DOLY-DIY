@@ -1,6 +1,7 @@
 var examples =
 [
     [ "ArmControl/main.cpp", "_arm_control_2main_8cpp-example.html", null ],
+    [ "BatteryControl/main.cpp", "_battery_control_2main_8cpp-example.html", null ],
     [ "Camera/main.cpp", "_camera_2main_8cpp-example.html", null ],
     [ "DriveControl/main.cpp", "_drive_control_2main_8cpp-example.html", null ],
     [ "EdgeControl/main.cpp", "_edge_control_2main_8cpp-example.html", null ],

@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -105,7 +105,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:af1d91275ef6e3745a66381c303bcf66c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Start playing a sound file (non-blocking).  <br /></td></tr>
 <tr class="memitem:ae6d519db2b945e411e2dd00dd8446f99" id="r_ae6d519db2b945e411e2dd00dd8446f99"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#ae6d519db2b945e411e2dd00dd8446f99">Abort</a> ()</td></tr>
 <tr class="memdesc:ae6d519db2b945e411e2dd00dd8446f99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Abort the currently playing sound (if any).  <br /></td></tr>
-<tr class="memitem:a344916d7720b3eac7b05e4b9f4871541" id="r_a344916d7720b3eac7b05e4b9f4871541"><td class="memItemLeft"><a class="el" href="_sound_control_8h.html#a43bbed058dcc0dcdb01213f239d7a6b3">SoundState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a344916d7720b3eac7b05e4b9f4871541">getState</a> ()</td></tr>
+<tr class="memitem:a344916d7720b3eac7b05e4b9f4871541" id="r_a344916d7720b3eac7b05e4b9f4871541"><td class="memItemLeft"><a class="el" href="source_2modules_2headers_2_sound_control_8h.html#a43bbed058dcc0dcdb01213f239d7a6b3">SoundState</a>&#160;</td><td class="memItemRight"><a class="el" href="#a344916d7720b3eac7b05e4b9f4871541">getState</a> ()</td></tr>
 <tr class="memdesc:a344916d7720b3eac7b05e4b9f4871541"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get current sound playback state.  <br /></td></tr>
 <tr class="memitem:a516aa30fed06087dd55800eac860f2cc" id="r_a516aa30fed06087dd55800eac860f2cc"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a516aa30fed06087dd55800eac860f2cc">isActive</a> ()</td></tr>
 <tr class="memdesc:a516aa30fed06087dd55800eac860f2cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Check whether the sound subsystem is active (initialized).  <br /></td></tr>
@@ -155,6 +155,8 @@ Functions</h2></td></tr>
 <li>1 : not initialized </li>
 </ul>
 </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_sound_control_2main_8cpp-example.html#a20">SoundControl/main.cpp</a>, and <a class="el" href="_tts_control_2main_8cpp-example.html#a9">TtsControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -165,7 +167,7 @@ Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="_sound_control_8h.html#a43bbed058dcc0dcdb01213f239d7a6b3">SoundState</a> SoundControl::getState </td>
+          <td class="memname"><a class="el" href="source_2modules_2headers_2_sound_control_8h.html#a43bbed058dcc0dcdb01213f239d7a6b3">SoundState</a> SoundControl::getState </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>
@@ -174,7 +176,9 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Get current sound playback state. </p>
-<dl class="section return"><dt>Returns</dt><dd>Current <a class="el" href="_sound_control_8h.html#a43bbed058dcc0dcdb01213f239d7a6b3" title="Sound activity state.">SoundState</a>. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>Current <a class="el" href="source_2modules_2headers_2_sound_control_8h.html#a43bbed058dcc0dcdb01213f239d7a6b3" title="Sound activity state.">SoundState</a>. </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_sound_control_2main_8cpp-example.html#_a14">SoundControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -196,6 +200,8 @@ Functions</h2></td></tr>
 <p>Get current library version. </p>
 <p>Original note: format 0.XYZ (3 digits after major).</p>
 <dl class="section return"><dt>Returns</dt><dd>Version as float. </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_sound_control_2main_8cpp-example.html#_a7">SoundControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -221,6 +227,8 @@ Functions</h2></td></tr>
 <li>-1 : loading failed </li>
 </ul>
 </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_sound_control_2main_8cpp-example.html#_a6">SoundControl/main.cpp</a>, and <a class="el" href="_tts_control_2main_8cpp-example.html#_a6">TtsControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -278,6 +286,8 @@ Functions</h2></td></tr>
 </ul>
 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>Playback happens asynchronously; use <a class="el" href="namespace_sound_event.html">SoundEvent</a> callbacks to track progress. </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_sound_control_2main_8cpp-example.html#a13">SoundControl/main.cpp</a>, and <a class="el" href="_tts_control_2main_8cpp-example.html#a7">TtsControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -304,6 +314,8 @@ Functions</h2></td></tr>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>0 on success; negative value on failure. </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_sound_control_2main_8cpp-example.html#a12">SoundControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>

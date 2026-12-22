@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -100,12 +100,18 @@ $(function(){initNavTree('group__doly__imucontrol.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-files" class="groupheader"><a id="files" name="files"></a>
 Files</h2></td></tr>
-<tr class="memitem:ImuControl_2Eh" id="r_ImuControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="_imu_control_8h.html">ImuControl.h</a></td></tr>
-<tr class="memdesc:_imu_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly IMU (Inertial Measurement Unit) control. <br /></td></tr>
-<tr class="memitem:ImuEvent_2Eh" id="r_ImuEvent_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="_imu_event_8h.html">ImuEvent.h</a></td></tr>
-<tr class="memdesc:_imu_event_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event registration helpers for the IMU subsystem. <br /></td></tr>
-<tr class="memitem:ImuEventListener_2Eh" id="r_ImuEventListener_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="_imu_event_listener_8h.html">ImuEventListener.h</a></td></tr>
-<tr class="memdesc:_imu_event_listener_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Listener interface and data types for IMU (Inertial Measurement Unit) events. <br /></td></tr>
+<tr class="memitem:ImuControl_2Eh" id="r_ImuControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="source_2modules_2headers_2_imu_control_8h.html">ImuControl.h</a></td></tr>
+<tr class="memdesc:source_2modules_2headers_2_imu_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly IMU (Inertial Measurement Unit) control. <br /></td></tr>
+<tr class="memitem:ImuEvent_2Eh" id="r_ImuEvent_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="source_2modules_2headers_2_imu_event_8h.html">ImuEvent.h</a></td></tr>
+<tr class="memdesc:source_2modules_2headers_2_imu_event_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event registration helpers for the IMU subsystem. <br /></td></tr>
+<tr class="memitem:ImuEventListener_2Eh" id="r_ImuEventListener_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="source_2modules_2headers_2_imu_event_listener_8h.html">ImuEventListener.h</a></td></tr>
+<tr class="memdesc:source_2modules_2headers_2_imu_event_listener_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Listener interface and data types for IMU (Inertial Measurement Unit) events. <br /></td></tr>
+<tr class="memitem:ImuControl_2Eh" id="r_ImuControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="examples_2cpp_2include_2_imu_control_8h.html">ImuControl.h</a></td></tr>
+<tr class="memdesc:examples_2cpp_2include_2_imu_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly IMU (Inertial Measurement Unit) control. <br /></td></tr>
+<tr class="memitem:ImuEvent_2Eh" id="r_ImuEvent_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="examples_2cpp_2include_2_imu_event_8h.html">ImuEvent.h</a></td></tr>
+<tr class="memdesc:examples_2cpp_2include_2_imu_event_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event registration helpers for the IMU subsystem. <br /></td></tr>
+<tr class="memitem:ImuEventListener_2Eh" id="r_ImuEventListener_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="examples_2cpp_2include_2_imu_event_listener_8h.html">ImuEventListener.h</a></td></tr>
+<tr class="memdesc:examples_2cpp_2include_2_imu_event_listener_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Listener interface and data types for IMU (Inertial Measurement Unit) events. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -133,6 +139,18 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a">ImuGesture::SHOCK_HARD</a>
 , <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073">ImuGesture::SHOCK_EXTREME</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3">ImuGesture::UNDEFINED</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f">ImuGesture::MOVE</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22">ImuGesture::LONG_SHAKE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087">ImuGesture::SHORT_SHAKE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c">ImuGesture::VIBRATE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425">ImuGesture::VIBRATE_EXTREME</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675">ImuGesture::SHOCK_LIGHT</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db">ImuGesture::SHOCK_MEDIUM</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a">ImuGesture::SHOCK_HARD</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073">ImuGesture::SHOCK_EXTREME</a>
 <br />
  }</td></tr>
 <tr class="memdesc:ga8682f3f85d2ba8443c20738680694b9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">High-level gesture types detected from IMU motion analysis.  <a href="#ga8682f3f85d2ba8443c20738680694b9a">More...</a><br /></td></tr>
@@ -144,6 +162,59 @@ Enumerations</h2></td></tr>
 , <br />
 &#160;&#160;<a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee">GestureDirection::FRONT</a>
 , <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0">GestureDirection::BACK</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758">GestureDirection::LEFT</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403">GestureDirection::RIGHT</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1">GestureDirection::UP</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f">GestureDirection::DOWN</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee">GestureDirection::FRONT</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0">GestureDirection::BACK</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:ga826c304fa96281f2fb0bd79f3c912285"><td class="mdescLeft">&#160;</td><td class="mdescRight">Direction associated with a detected gesture (where the motion came from).  <a href="#ga826c304fa96281f2fb0bd79f3c912285">More...</a><br /></td></tr>
+<tr class="memitem:ga8682f3f85d2ba8443c20738680694b9a" id="r_ga8682f3f85d2ba8443c20738680694b9a"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga8682f3f85d2ba8443c20738680694b9a">ImuGesture</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3">ImuGesture::UNDEFINED</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f">ImuGesture::MOVE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22">ImuGesture::LONG_SHAKE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087">ImuGesture::SHORT_SHAKE</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c">ImuGesture::VIBRATE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425">ImuGesture::VIBRATE_EXTREME</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675">ImuGesture::SHOCK_LIGHT</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db">ImuGesture::SHOCK_MEDIUM</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a">ImuGesture::SHOCK_HARD</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073">ImuGesture::SHOCK_EXTREME</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3">ImuGesture::UNDEFINED</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f">ImuGesture::MOVE</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22">ImuGesture::LONG_SHAKE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087">ImuGesture::SHORT_SHAKE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c">ImuGesture::VIBRATE</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425">ImuGesture::VIBRATE_EXTREME</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675">ImuGesture::SHOCK_LIGHT</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db">ImuGesture::SHOCK_MEDIUM</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a">ImuGesture::SHOCK_HARD</a>
+, <a class="el" href="#gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073">ImuGesture::SHOCK_EXTREME</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:ga8682f3f85d2ba8443c20738680694b9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">High-level gesture types detected from IMU motion analysis.  <a href="#ga8682f3f85d2ba8443c20738680694b9a">More...</a><br /></td></tr>
+<tr class="memitem:ga826c304fa96281f2fb0bd79f3c912285" id="r_ga826c304fa96281f2fb0bd79f3c912285"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga826c304fa96281f2fb0bd79f3c912285">GestureDirection</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758">GestureDirection::LEFT</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403">GestureDirection::RIGHT</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1">GestureDirection::UP</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f">GestureDirection::DOWN</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee">GestureDirection::FRONT</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0">GestureDirection::BACK</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758">GestureDirection::LEFT</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403">GestureDirection::RIGHT</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1">GestureDirection::UP</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f">GestureDirection::DOWN</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee">GestureDirection::FRONT</a>
+, <a class="el" href="#gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0">GestureDirection::BACK</a>
 <br />
  }</td></tr>
 <tr class="memdesc:ga826c304fa96281f2fb0bd79f3c912285"><td class="mdescLeft">&#160;</td><td class="mdescRight">Direction associated with a detected gesture (where the motion came from).  <a href="#ga826c304fa96281f2fb0bd79f3c912285">More...</a><br /></td></tr>
@@ -153,7 +224,7 @@ Enumerations</h2></td></tr>
 <p>IMU module.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ga826c304fa96281f2fb0bd79f3c912285" name="ga826c304fa96281f2fb0bd79f3c912285"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga826c304fa96281f2fb0bd79f3c912285">&#9670;&#160;</a></span>GestureDirection</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga826c304fa96281f2fb0bd79f3c912285">&#9670;&#160;</a></span>GestureDirection <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -180,12 +251,58 @@ Enumerations</h2></td></tr>
 <tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f" name="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f"></a>DOWN&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee" name="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee"></a>FRONT&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0" name="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0"></a>BACK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758" name="gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758"></a>LEFT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403" name="gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403"></a>RIGHT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1" name="gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1"></a>UP&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f" name="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f"></a>DOWN&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee" name="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee"></a>FRONT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0" name="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0"></a>BACK&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
 </div>
+<a id="ga826c304fa96281f2fb0bd79f3c912285" name="ga826c304fa96281f2fb0bd79f3c912285"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga826c304fa96281f2fb0bd79f3c912285">&#9670;&#160;</a></span>GestureDirection <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ga826c304fa96281f2fb0bd79f3c912285">GestureDirection</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Direction associated with a detected gesture (where the motion came from). </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758" name="gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758"></a>LEFT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403" name="gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403"></a>RIGHT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1" name="gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1"></a>UP&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f" name="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f"></a>DOWN&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee" name="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee"></a>FRONT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0" name="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0"></a>BACK&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758" name="gga826c304fa96281f2fb0bd79f3c912285a684d325a7303f52e64011467ff5c5758"></a>LEFT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403" name="gga826c304fa96281f2fb0bd79f3c912285a21507b40c80068eda19865706fdc2403"></a>RIGHT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1" name="gga826c304fa96281f2fb0bd79f3c912285afbaedde498cdead4f2780217646e9ba1"></a>UP&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f" name="gga826c304fa96281f2fb0bd79f3c912285ac4e0e4e3118472beeb2ae75827450f1f"></a>DOWN&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee" name="gga826c304fa96281f2fb0bd79f3c912285abb2fe5c916efb43aab8cbb68f997d2ee"></a>FRONT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0" name="gga826c304fa96281f2fb0bd79f3c912285a1dd26f1f1790f0b56d5752fb0fbecef0"></a>BACK&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_imu_control_2main_8cpp-example.html#_a8">ImuControl/main.cpp</a>.</dd>
+</dl>
+
+</div>
+</div>
 <a id="ga8682f3f85d2ba8443c20738680694b9a" name="ga8682f3f85d2ba8443c20738680694b9a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8682f3f85d2ba8443c20738680694b9a">&#9670;&#160;</a></span>ImuGesture</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8682f3f85d2ba8443c20738680694b9a">&#9670;&#160;</a></span>ImuGesture <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -226,7 +343,95 @@ Enumerations</h2></td></tr>
 </td></tr>
 <tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073" name="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073"></a>SHOCK_EXTREME&#160;</td><td class="fielddoc"><p>Extreme shock/impact detected. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3" name="gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3"></a>UNDEFINED&#160;</td><td class="fielddoc"><p>No gesture / unknown state. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f" name="gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f"></a>MOVE&#160;</td><td class="fielddoc"><p>Minor movement detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22" name="gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22"></a>LONG_SHAKE&#160;</td><td class="fielddoc"><p>Long-distance shake detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087" name="gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087"></a>SHORT_SHAKE&#160;</td><td class="fielddoc"><p>Short-distance shake detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c" name="gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c"></a>VIBRATE&#160;</td><td class="fielddoc"><p>Vibration detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425" name="gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425"></a>VIBRATE_EXTREME&#160;</td><td class="fielddoc"><p>Strong/continuous vibration detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675" name="gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675"></a>SHOCK_LIGHT&#160;</td><td class="fielddoc"><p>Light shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db" name="gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db"></a>SHOCK_MEDIUM&#160;</td><td class="fielddoc"><p>Medium shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a" name="gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a"></a>SHOCK_HARD&#160;</td><td class="fielddoc"><p>Hard shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073" name="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073"></a>SHOCK_EXTREME&#160;</td><td class="fielddoc"><p>Extreme shock/impact detected. </p>
+</td></tr>
 </table>
+
+</div>
+</div>
+<a id="ga8682f3f85d2ba8443c20738680694b9a" name="ga8682f3f85d2ba8443c20738680694b9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8682f3f85d2ba8443c20738680694b9a">&#9670;&#160;</a></span>ImuGesture <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ga8682f3f85d2ba8443c20738680694b9a">ImuGesture</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>High-level gesture types detected from IMU motion analysis. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3" name="gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3"></a>UNDEFINED&#160;</td><td class="fielddoc"><p>No gesture / unknown state. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f" name="gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f"></a>MOVE&#160;</td><td class="fielddoc"><p>Minor movement detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22" name="gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22"></a>LONG_SHAKE&#160;</td><td class="fielddoc"><p>Long-distance shake detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087" name="gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087"></a>SHORT_SHAKE&#160;</td><td class="fielddoc"><p>Short-distance shake detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c" name="gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c"></a>VIBRATE&#160;</td><td class="fielddoc"><p>Vibration detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425" name="gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425"></a>VIBRATE_EXTREME&#160;</td><td class="fielddoc"><p>Strong/continuous vibration detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675" name="gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675"></a>SHOCK_LIGHT&#160;</td><td class="fielddoc"><p>Light shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db" name="gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db"></a>SHOCK_MEDIUM&#160;</td><td class="fielddoc"><p>Medium shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a" name="gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a"></a>SHOCK_HARD&#160;</td><td class="fielddoc"><p>Hard shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073" name="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073"></a>SHOCK_EXTREME&#160;</td><td class="fielddoc"><p>Extreme shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3" name="gga8682f3f85d2ba8443c20738680694b9aa0db45d2a4141101bdfe48e3314cfbca3"></a>UNDEFINED&#160;</td><td class="fielddoc"><p>No gesture / unknown state. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f" name="gga8682f3f85d2ba8443c20738680694b9aaf7f93635f8e193a924ae4a691bb66b8f"></a>MOVE&#160;</td><td class="fielddoc"><p>Minor movement detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22" name="gga8682f3f85d2ba8443c20738680694b9aa50cae2eddae7e675ba1ec6052b2a8d22"></a>LONG_SHAKE&#160;</td><td class="fielddoc"><p>Long-distance shake detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087" name="gga8682f3f85d2ba8443c20738680694b9aa73c2cd009e457616b4095729f42d4087"></a>SHORT_SHAKE&#160;</td><td class="fielddoc"><p>Short-distance shake detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c" name="gga8682f3f85d2ba8443c20738680694b9aa196638e0e14615c2653f2e85b919f30c"></a>VIBRATE&#160;</td><td class="fielddoc"><p>Vibration detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425" name="gga8682f3f85d2ba8443c20738680694b9aa5db9e698f7693132c80a008d828ba425"></a>VIBRATE_EXTREME&#160;</td><td class="fielddoc"><p>Strong/continuous vibration detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675" name="gga8682f3f85d2ba8443c20738680694b9aa6450f77f831270e5c2c8571e4e6ec675"></a>SHOCK_LIGHT&#160;</td><td class="fielddoc"><p>Light shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db" name="gga8682f3f85d2ba8443c20738680694b9aa223f1fdb8ac53417af1c28acb7f118db"></a>SHOCK_MEDIUM&#160;</td><td class="fielddoc"><p>Medium shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a" name="gga8682f3f85d2ba8443c20738680694b9aa705dcdc96ae7198e16a1ce188f882f7a"></a>SHOCK_HARD&#160;</td><td class="fielddoc"><p>Hard shock/impact detected. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073" name="gga8682f3f85d2ba8443c20738680694b9aabadfc3751c094215195d40c024972073"></a>SHOCK_EXTREME&#160;</td><td class="fielddoc"><p>Extreme shock/impact detected. </p>
+</td></tr>
+</table>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_imu_control_2main_8cpp-example.html#_a7">ImuControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>

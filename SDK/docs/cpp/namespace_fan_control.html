@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -125,12 +125,15 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Dispose the Fan Control module and release resources. </p>
+<p>Dispose the Temperature Control module and release resources.</p>
 <dl class="section return"><dt>Returns</dt><dd>Status code:<ul>
 <li>0 : success</li>
 <li>1 : not initialized</li>
 <li>&lt;0 : error </li>
 </ul>
 </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_fan_control_2main_8cpp-example.html#a5">FanControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -152,6 +155,8 @@ Functions</h2></td></tr>
 <p>Get current library version. </p>
 <p>Original note: format 0.XYZ (3 digits after major).</p>
 <dl class="section return"><dt>Returns</dt><dd>Version as float. </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_fan_control_2main_8cpp-example.html#_a3">FanControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -171,6 +176,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Initialize the Fan Control module. </p>
+<p>Initialize the Temperature Control module.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">auto_control</td><td>If true, automatic temperature control will manage fan speed.</td></tr>
@@ -180,9 +186,23 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>Status code:<ul>
 <li>0 : success</li>
 <li>1 : already initialized</li>
+<li>&lt;0 : error (implementation-defined)</li>
+</ul>
+</dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">auto_control</td><td>If true, automatic temperature control will manage fan speed based on temperature readings (implementation-defined policy).</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Status code:<ul>
+<li>0 : success</li>
+<li>1 : already initialized</li>
 <li>&lt;0 : error (implementation-defined) </li>
 </ul>
 </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_fan_control_2main_8cpp-example.html#_a2">FanControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>
@@ -202,6 +222,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Check whether the Fan Control module is active (initialized). </p>
+<p>Check whether the Temperature Control module is active (initialized).</p>
 <dl class="section return"><dt>Returns</dt><dd>true if initialized; false otherwise. </dd></dl>
 
 </div>
@@ -233,6 +254,8 @@ Functions</h2></td></tr>
 </ul>
 </dd></dl>
 <dl class="section note"><dt>Note</dt><dd>If <code>auto_control</code> was enabled in <a class="el" href="#aee044f4bdd00f4d6ff75945eabe4ff33" title="Initialize the Fan Control module.">init()</a>, the automatic controller may override or adjust the fan speed over time. </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_fan_control_2main_8cpp-example.html#a4">FanControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>

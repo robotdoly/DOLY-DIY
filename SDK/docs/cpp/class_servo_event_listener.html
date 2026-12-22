@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -98,10 +98,17 @@ $(function(){initNavTree('class_servo_event_listener.html','','class_servo_event
 <p>Observer interface for receiving servo completion/abort/error events.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="_servo_event_listener_8h_source.html">ServoEventListener.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="source_2modules_2headers_2_servo_event_listener_8h_source.html">ServoEventListener.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a07e8e7f86bfe4493fa2d57054330a730" id="r_a07e8e7f86bfe4493fa2d57054330a730"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a07e8e7f86bfe4493fa2d57054330a730">~ServoEventListener</a> ()=default</td></tr>
+<tr class="memitem:a1d369c26f63eb30a757df2cc66ca6568" id="r_a1d369c26f63eb30a757df2cc66ca6568"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a1d369c26f63eb30a757df2cc66ca6568">onServoAbort</a> (uint16_t id, <a class="el" href="group__doly__servocontrol.html#gafc52a755359188c6349f7b93c56046a5">ServoId</a> channel)</td></tr>
+<tr class="memdesc:a1d369c26f63eb30a757df2cc66ca6568"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a servo action is aborted.  <br /></td></tr>
+<tr class="memitem:a419ea940d549747a36609500aed3e689" id="r_a419ea940d549747a36609500aed3e689"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a419ea940d549747a36609500aed3e689">onServoError</a> (uint16_t id, <a class="el" href="group__doly__servocontrol.html#gafc52a755359188c6349f7b93c56046a5">ServoId</a> channel)</td></tr>
+<tr class="memdesc:a419ea940d549747a36609500aed3e689"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a servo action fails.  <br /></td></tr>
+<tr class="memitem:a4a5dd3d9accf26c661cd98c371bb348a" id="r_a4a5dd3d9accf26c661cd98c371bb348a"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a4a5dd3d9accf26c661cd98c371bb348a">onServoComplete</a> (uint16_t id, <a class="el" href="group__doly__servocontrol.html#gafc52a755359188c6349f7b93c56046a5">ServoId</a> channel)</td></tr>
+<tr class="memdesc:a4a5dd3d9accf26c661cd98c371bb348a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a servo action completes successfully.  <br /></td></tr>
 <tr class="memitem:a07e8e7f86bfe4493fa2d57054330a730" id="r_a07e8e7f86bfe4493fa2d57054330a730"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a07e8e7f86bfe4493fa2d57054330a730">~ServoEventListener</a> ()=default</td></tr>
 <tr class="memitem:a1d369c26f63eb30a757df2cc66ca6568" id="r_a1d369c26f63eb30a757df2cc66ca6568"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a1d369c26f63eb30a757df2cc66ca6568">onServoAbort</a> (uint16_t id, <a class="el" href="group__doly__servocontrol.html#gafc52a755359188c6349f7b93c56046a5">ServoId</a> channel)</td></tr>
 <tr class="memdesc:a1d369c26f63eb30a757df2cc66ca6568"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a servo action is aborted.  <br /></td></tr>
@@ -116,7 +123,32 @@ Public Member Functions</h2></td></tr>
 <dl class="section warning"><dt>Warning</dt><dd>Do not destroy a listener object while it is registered. </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a07e8e7f86bfe4493fa2d57054330a730" name="a07e8e7f86bfe4493fa2d57054330a730"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a07e8e7f86bfe4493fa2d57054330a730">&#9670;&#160;</a></span>~ServoEventListener()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a07e8e7f86bfe4493fa2d57054330a730">&#9670;&#160;</a></span>~ServoEventListener() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ServoEventListener::~ServoEventListener </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a07e8e7f86bfe4493fa2d57054330a730" name="a07e8e7f86bfe4493fa2d57054330a730"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07e8e7f86bfe4493fa2d57054330a730">&#9670;&#160;</a></span>~ServoEventListener() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -142,7 +174,45 @@ Public Member Functions</h2></td></tr>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a1d369c26f63eb30a757df2cc66ca6568" name="a1d369c26f63eb30a757df2cc66ca6568"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d369c26f63eb30a757df2cc66ca6568">&#9670;&#160;</a></span>onServoAbort()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d369c26f63eb30a757df2cc66ca6568">&#9670;&#160;</a></span>onServoAbort() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ServoEventListener::onServoAbort </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__doly__servocontrol.html#gafc52a755359188c6349f7b93c56046a5">ServoId</a></td>          <td class="paramname"><span class="paramname"><em>channel</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a servo action is aborted. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>Action identifier passed to <a class="el" href="namespace_servo_control.html#a5b18c8d3ccf58584c91c57c2b5e44140" title="Set a servo target angle.">ServoControl::setServo()</a>. </td></tr>
+    <tr><td class="paramname">channel</td><td>Servo channel. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a1d369c26f63eb30a757df2cc66ca6568" name="a1d369c26f63eb30a757df2cc66ca6568"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d369c26f63eb30a757df2cc66ca6568">&#9670;&#160;</a></span>onServoAbort() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -180,7 +250,45 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a4a5dd3d9accf26c661cd98c371bb348a" name="a4a5dd3d9accf26c661cd98c371bb348a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4a5dd3d9accf26c661cd98c371bb348a">&#9670;&#160;</a></span>onServoComplete()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a5dd3d9accf26c661cd98c371bb348a">&#9670;&#160;</a></span>onServoComplete() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ServoEventListener::onServoComplete </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__doly__servocontrol.html#gafc52a755359188c6349f7b93c56046a5">ServoId</a></td>          <td class="paramname"><span class="paramname"><em>channel</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a servo action completes successfully. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>Action identifier passed to <a class="el" href="namespace_servo_control.html#a5b18c8d3ccf58584c91c57c2b5e44140" title="Set a servo target angle.">ServoControl::setServo()</a>. </td></tr>
+    <tr><td class="paramname">channel</td><td>Servo channel. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a4a5dd3d9accf26c661cd98c371bb348a" name="a4a5dd3d9accf26c661cd98c371bb348a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a5dd3d9accf26c661cd98c371bb348a">&#9670;&#160;</a></span>onServoComplete() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -218,7 +326,7 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a419ea940d549747a36609500aed3e689" name="a419ea940d549747a36609500aed3e689"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a419ea940d549747a36609500aed3e689">&#9670;&#160;</a></span>onServoError()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a419ea940d549747a36609500aed3e689">&#9670;&#160;</a></span>onServoError() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -255,8 +363,47 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following file:<ul>
-<li>modules/headers/<a class="el" href="_servo_event_listener_8h_source.html">ServoEventListener.h</a></li>
+<a id="a419ea940d549747a36609500aed3e689" name="a419ea940d549747a36609500aed3e689"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a419ea940d549747a36609500aed3e689">&#9670;&#160;</a></span>onServoError() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ServoEventListener::onServoError </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__doly__servocontrol.html#gafc52a755359188c6349f7b93c56046a5">ServoId</a></td>          <td class="paramname"><span class="paramname"><em>channel</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a servo action fails. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>Action identifier passed to <a class="el" href="namespace_servo_control.html#a5b18c8d3ccf58584c91c57c2b5e44140" title="Set a servo target angle.">ServoControl::setServo()</a>. </td></tr>
+    <tr><td class="paramname">channel</td><td>Servo channel. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following files:<ul>
+<li>modules/headers/<a class="el" href="source_2modules_2headers_2_servo_event_listener_8h_source.html">ServoEventListener.h</a></li>
+<li>D:/projects/Doly_CE/Visual/Doxygen/examples/cpp/include/<a class="el" href="examples_2cpp_2include_2_servo_event_listener_8h_source.html">ServoEventListener.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

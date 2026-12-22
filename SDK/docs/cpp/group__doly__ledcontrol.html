@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -100,10 +100,14 @@ $(function(){initNavTree('group__doly__ledcontrol.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-files" class="groupheader"><a id="files" name="files"></a>
 Files</h2></td></tr>
-<tr class="memitem:LedControl_2Eh" id="r_LedControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="_led_control_8h.html">LedControl.h</a></td></tr>
-<tr class="memdesc:_led_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly LED control. <br /></td></tr>
-<tr class="memitem:LedEvent_2Eh" id="r_LedEvent_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="_led_event_8h.html">LedEvent.h</a></td></tr>
-<tr class="memdesc:_led_event_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event registration helpers for the LED subsystem. <br /></td></tr>
+<tr class="memitem:LedControl_2Eh" id="r_LedControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="source_2modules_2headers_2_led_control_8h.html">LedControl.h</a></td></tr>
+<tr class="memdesc:source_2modules_2headers_2_led_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly LED control. <br /></td></tr>
+<tr class="memitem:LedEvent_2Eh" id="r_LedEvent_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="source_2modules_2headers_2_led_event_8h.html">LedEvent.h</a></td></tr>
+<tr class="memdesc:source_2modules_2headers_2_led_event_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event registration helpers for the LED subsystem. <br /></td></tr>
+<tr class="memitem:LedControl_2Eh" id="r_LedControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="examples_2cpp_2include_2_led_control_8h.html">LedControl.h</a></td></tr>
+<tr class="memdesc:examples_2cpp_2include_2_led_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly LED control. <br /></td></tr>
+<tr class="memitem:LedEvent_2Eh" id="r_LedEvent_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="examples_2cpp_2include_2_led_event_8h.html">LedEvent.h</a></td></tr>
+<tr class="memdesc:examples_2cpp_2include_2_led_event_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Event registration helpers for the LED subsystem. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -114,17 +118,56 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
-<tr class="memitem:ga889a635ae84c20461ac4c52b849b47d3" id="r_ga889a635ae84c20461ac4c52b849b47d3"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a> : uint8_t { <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197">LedSide::BOTH</a>
+<tr class="memitem:ga889a635ae84c20461ac4c52b849b47d3" id="r_ga889a635ae84c20461ac4c52b849b47d3"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197">LedSide::BOTH</a>
 , <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758">LedSide::LEFT</a>
 , <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403">LedSide::RIGHT</a>
+, <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197">LedSide::BOTH</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758">LedSide::LEFT</a>
+, <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403">LedSide::RIGHT</a>
+<br />
  }</td></tr>
 <tr class="memdesc:ga889a635ae84c20461ac4c52b849b47d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which LED(s) to address.  <a href="#ga889a635ae84c20461ac4c52b849b47d3">More...</a><br /></td></tr>
-<tr class="memitem:ga2d56f056f0fbbe728245ed822944410f" id="r_ga2d56f056f0fbbe728245ed822944410f"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga2d56f056f0fbbe728245ed822944410f">LedActivityState</a> : uint8_t { <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323">LedActivityState::FREE</a>
+<tr class="memitem:ga2d56f056f0fbbe728245ed822944410f" id="r_ga2d56f056f0fbbe728245ed822944410f"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga2d56f056f0fbbe728245ed822944410f">LedActivityState</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323">LedActivityState::FREE</a>
 , <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd">LedActivityState::RUNNING</a>
 , <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e">LedActivityState::COMPLETED</a>
+, <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323">LedActivityState::FREE</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd">LedActivityState::RUNNING</a>
+, <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e">LedActivityState::COMPLETED</a>
+<br />
  }</td></tr>
 <tr class="memdesc:ga2d56f056f0fbbe728245ed822944410f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activity lifecycle state.  <a href="#ga2d56f056f0fbbe728245ed822944410f">More...</a><br /></td></tr>
 <tr class="memitem:ga3ef6c2452012721d580de0990a0f8303" id="r_ga3ef6c2452012721d580de0990a0f8303"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga3ef6c2452012721d580de0990a0f8303">LedErrorType</a> : uint8_t { <a class="el" href="#gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38">LedErrorType::ABORT</a>
+, <a class="el" href="#gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38">LedErrorType::ABORT</a>
+ }</td></tr>
+<tr class="memdesc:ga3ef6c2452012721d580de0990a0f8303"><td class="mdescLeft">&#160;</td><td class="mdescRight">Error type reported by the LED subsystem.  <a href="#ga3ef6c2452012721d580de0990a0f8303">More...</a><br /></td></tr>
+<tr class="memitem:ga889a635ae84c20461ac4c52b849b47d3" id="r_ga889a635ae84c20461ac4c52b849b47d3"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197">LedSide::BOTH</a>
+, <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758">LedSide::LEFT</a>
+, <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403">LedSide::RIGHT</a>
+, <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197">LedSide::BOTH</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758">LedSide::LEFT</a>
+, <a class="el" href="#gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403">LedSide::RIGHT</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:ga889a635ae84c20461ac4c52b849b47d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which LED(s) to address.  <a href="#ga889a635ae84c20461ac4c52b849b47d3">More...</a><br /></td></tr>
+<tr class="memitem:ga2d56f056f0fbbe728245ed822944410f" id="r_ga2d56f056f0fbbe728245ed822944410f"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga2d56f056f0fbbe728245ed822944410f">LedActivityState</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323">LedActivityState::FREE</a>
+, <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd">LedActivityState::RUNNING</a>
+, <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e">LedActivityState::COMPLETED</a>
+, <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323">LedActivityState::FREE</a>
+, <br />
+&#160;&#160;<a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd">LedActivityState::RUNNING</a>
+, <a class="el" href="#gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e">LedActivityState::COMPLETED</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:ga2d56f056f0fbbe728245ed822944410f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activity lifecycle state.  <a href="#ga2d56f056f0fbbe728245ed822944410f">More...</a><br /></td></tr>
+<tr class="memitem:ga3ef6c2452012721d580de0990a0f8303" id="r_ga3ef6c2452012721d580de0990a0f8303"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga3ef6c2452012721d580de0990a0f8303">LedErrorType</a> : uint8_t { <a class="el" href="#gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38">LedErrorType::ABORT</a>
+, <a class="el" href="#gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38">LedErrorType::ABORT</a>
  }</td></tr>
 <tr class="memdesc:ga3ef6c2452012721d580de0990a0f8303"><td class="mdescLeft">&#160;</td><td class="mdescRight">Error type reported by the LED subsystem.  <a href="#ga3ef6c2452012721d580de0990a0f8303">More...</a><br /></td></tr>
 </table>
@@ -133,7 +176,7 @@ Enumerations</h2></td></tr>
 <p>LED control module.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ga2d56f056f0fbbe728245ed822944410f" name="ga2d56f056f0fbbe728245ed822944410f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2d56f056f0fbbe728245ed822944410f">&#9670;&#160;</a></span>LedActivityState</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2d56f056f0fbbe728245ed822944410f">&#9670;&#160;</a></span>LedActivityState <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -160,12 +203,56 @@ Enumerations</h2></td></tr>
 </td></tr>
 <tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e" name="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e"></a>COMPLETED&#160;</td><td class="fielddoc"><p>Activity completed successfully. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323" name="gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323"></a>FREE&#160;</td><td class="fielddoc"><p>No pending activity. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd" name="gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd"></a>RUNNING&#160;</td><td class="fielddoc"><p>Activity is running (being processed by the worker). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e" name="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e"></a>COMPLETED&#160;</td><td class="fielddoc"><p>Activity completed successfully. </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="ga2d56f056f0fbbe728245ed822944410f" name="ga2d56f056f0fbbe728245ed822944410f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2d56f056f0fbbe728245ed822944410f">&#9670;&#160;</a></span>LedActivityState <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ga2d56f056f0fbbe728245ed822944410f">LedActivityState</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Activity lifecycle state. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323" name="gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323"></a>FREE&#160;</td><td class="fielddoc"><p>No pending activity. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd" name="gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd"></a>RUNNING&#160;</td><td class="fielddoc"><p>Activity is running (being processed by the worker). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e" name="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e"></a>COMPLETED&#160;</td><td class="fielddoc"><p>Activity completed successfully. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323" name="gga2d56f056f0fbbe728245ed822944410fa88c189a42c87aa49d667fc8ab76bc323"></a>FREE&#160;</td><td class="fielddoc"><p>No pending activity. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd" name="gga2d56f056f0fbbe728245ed822944410fa43491564ebcfd38568918efbd6e840fd"></a>RUNNING&#160;</td><td class="fielddoc"><p>Activity is running (being processed by the worker). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e" name="gga2d56f056f0fbbe728245ed822944410fa8f7afecbc8fbc4cd0f50a57d1172482e"></a>COMPLETED&#160;</td><td class="fielddoc"><p>Activity completed successfully. </p>
+</td></tr>
 </table>
 
 </div>
 </div>
 <a id="ga3ef6c2452012721d580de0990a0f8303" name="ga3ef6c2452012721d580de0990a0f8303"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3ef6c2452012721d580de0990a0f8303">&#9670;&#160;</a></span>LedErrorType</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3ef6c2452012721d580de0990a0f8303">&#9670;&#160;</a></span>LedErrorType <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -188,12 +275,46 @@ Enumerations</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38" name="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38"></a>ABORT&#160;</td><td class="fielddoc"><p>Activity was aborted/cancelled. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38" name="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38"></a>ABORT&#160;</td><td class="fielddoc"><p>Activity was aborted/cancelled. </p>
+</td></tr>
 </table>
 
 </div>
 </div>
+<a id="ga3ef6c2452012721d580de0990a0f8303" name="ga3ef6c2452012721d580de0990a0f8303"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3ef6c2452012721d580de0990a0f8303">&#9670;&#160;</a></span>LedErrorType <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ga3ef6c2452012721d580de0990a0f8303">LedErrorType</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Error type reported by the LED subsystem. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38" name="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38"></a>ABORT&#160;</td><td class="fielddoc"><p>Activity was aborted/cancelled. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38" name="gga3ef6c2452012721d580de0990a0f8303a8d12a2ca7e5a64036d7251a3eda51a38"></a>ABORT&#160;</td><td class="fielddoc"><p>Activity was aborted/cancelled. </p>
+</td></tr>
+</table>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_led_control_2main_8cpp-example.html#_a3">LedControl/main.cpp</a>.</dd>
+</dl>
+
+</div>
+</div>
 <a id="ga889a635ae84c20461ac4c52b849b47d3" name="ga889a635ae84c20461ac4c52b849b47d3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga889a635ae84c20461ac4c52b849b47d3">&#9670;&#160;</a></span>LedSide</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga889a635ae84c20461ac4c52b849b47d3">&#9670;&#160;</a></span>LedSide <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220,7 +341,53 @@ Enumerations</h2></td></tr>
 </td></tr>
 <tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403" name="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403"></a>RIGHT&#160;</td><td class="fielddoc"><p>Right LED. </p>
 </td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197" name="gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197"></a>BOTH&#160;</td><td class="fielddoc"><p>Apply to both sides (left and right). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758" name="gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758"></a>LEFT&#160;</td><td class="fielddoc"><p>Left LED. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403" name="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403"></a>RIGHT&#160;</td><td class="fielddoc"><p>Right LED. </p>
+</td></tr>
 </table>
+
+</div>
+</div>
+<a id="ga889a635ae84c20461ac4c52b849b47d3" name="ga889a635ae84c20461ac4c52b849b47d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga889a635ae84c20461ac4c52b849b47d3">&#9670;&#160;</a></span>LedSide <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a> : uint8_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Which LED(s) to address. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197" name="gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197"></a>BOTH&#160;</td><td class="fielddoc"><p>Apply to both sides (left and right). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758" name="gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758"></a>LEFT&#160;</td><td class="fielddoc"><p>Left LED. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403" name="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403"></a>RIGHT&#160;</td><td class="fielddoc"><p>Right LED. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197" name="gga889a635ae84c20461ac4c52b849b47d3a6328e5e3186c227a021ef2ff77e40197"></a>BOTH&#160;</td><td class="fielddoc"><p>Apply to both sides (left and right). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758" name="gga889a635ae84c20461ac4c52b849b47d3a684d325a7303f52e64011467ff5c5758"></a>LEFT&#160;</td><td class="fielddoc"><p>Left LED. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403" name="gga889a635ae84c20461ac4c52b849b47d3a21507b40c80068eda19865706fdc2403"></a>RIGHT&#160;</td><td class="fielddoc"><p>Right LED. </p>
+</td></tr>
+</table>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_led_control_2main_8cpp-example.html#_a1">LedControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>

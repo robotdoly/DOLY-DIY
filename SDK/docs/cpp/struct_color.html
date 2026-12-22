@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -98,15 +98,27 @@ $(function(){initNavTree('struct_color.html','','struct_color-members'); });
 <p>Simple 8-bit RGB color container and conversion helpers.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="_color_8h_source.html">Color.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="source_2modules_2headers_2_color_8h_source.html">Color.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:acc9adce01c94009aabc26477810dc4dc" id="r_acc9adce01c94009aabc26477810dc4dc"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#acc9adce01c94009aabc26477810dc4dc">toString</a> ()</td></tr>
 <tr class="memdesc:acc9adce01c94009aabc26477810dc4dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this color to a human-readable string.  <br /></td></tr>
+<tr class="memitem:acc9adce01c94009aabc26477810dc4dc" id="r_acc9adce01c94009aabc26477810dc4dc"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#acc9adce01c94009aabc26477810dc4dc">toString</a> ()</td></tr>
+<tr class="memdesc:acc9adce01c94009aabc26477810dc4dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert this color to a human-readable string.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a8548ec44324d7fc2d1cffa551b72309c" id="r_a8548ec44324d7fc2d1cffa551b72309c"><td class="memItemLeft">static <a class="el" href="struct_color.html">Color</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8548ec44324d7fc2d1cffa551b72309c">getColor</a> (uint8_t <a class="el" href="#aecbc1a4121c21990512e7c10544d6ece">r</a>, uint8_t <a class="el" href="#a23331f00b02491a901873b5085461d99">g</a>, uint8_t <a class="el" href="#a78ede410fb277ade36fbb157f0235d6f">b</a>)</td></tr>
+<tr class="memdesc:a8548ec44324d7fc2d1cffa551b72309c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a> from explicit RGB values.  <br /></td></tr>
+<tr class="memitem:af962ea76998c8e8bcc8d7fd698a9fbeb" id="r_af962ea76998c8e8bcc8d7fd698a9fbeb"><td class="memItemLeft">static <a class="el" href="struct_color.html">Color</a>&#160;</td><td class="memItemRight"><a class="el" href="#af962ea76998c8e8bcc8d7fd698a9fbeb">hexToRgb</a> (std::string hex)</td></tr>
+<tr class="memdesc:af962ea76998c8e8bcc8d7fd698a9fbeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a hex color string to RGB.  <br /></td></tr>
+<tr class="memitem:afbf2d7a656ee2711ad9ab14defae88dd" id="r_afbf2d7a656ee2711ad9ab14defae88dd"><td class="memItemLeft">static <a class="el" href="struct_color.html">Color</a>&#160;</td><td class="memItemRight"><a class="el" href="#afbf2d7a656ee2711ad9ab14defae88dd">getColor</a> (<a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9">ColorCode</a> code)</td></tr>
+<tr class="memdesc:afbf2d7a656ee2711ad9ab14defae88dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a predefined <a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9" title="Predefined color identifiers.">ColorCode</a> to an RGB <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a>.  <br /></td></tr>
+<tr class="memitem:ae50f21eff7c97fbb7249cbcc252b8b91" id="r_ae50f21eff7c97fbb7249cbcc252b8b91"><td class="memItemLeft">static <a class="el" href="struct_color.html">Color</a>&#160;</td><td class="memItemRight"><a class="el" href="#ae50f21eff7c97fbb7249cbcc252b8b91">getLEDColor</a> (<a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9">ColorCode</a> code)</td></tr>
+<tr class="memdesc:ae50f21eff7c97fbb7249cbcc252b8b91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a <a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9" title="Predefined color identifiers.">ColorCode</a> to the closest LED-safe color tone.  <br /></td></tr>
+<tr class="memitem:af99120037965c3c2add751e282013fd8" id="r_af99120037965c3c2add751e282013fd8"><td class="memItemLeft">static std::string&#160;</td><td class="memItemRight"><a class="el" href="#af99120037965c3c2add751e282013fd8">getColorName</a> (<a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9">ColorCode</a> code)</td></tr>
+<tr class="memdesc:af99120037965c3c2add751e282013fd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get a human-readable name for a color code.  <br /></td></tr>
 <tr class="memitem:a8548ec44324d7fc2d1cffa551b72309c" id="r_a8548ec44324d7fc2d1cffa551b72309c"><td class="memItemLeft">static <a class="el" href="struct_color.html">Color</a>&#160;</td><td class="memItemRight"><a class="el" href="#a8548ec44324d7fc2d1cffa551b72309c">getColor</a> (uint8_t <a class="el" href="#aecbc1a4121c21990512e7c10544d6ece">r</a>, uint8_t <a class="el" href="#a23331f00b02491a901873b5085461d99">g</a>, uint8_t <a class="el" href="#a78ede410fb277ade36fbb157f0235d6f">b</a>)</td></tr>
 <tr class="memdesc:a8548ec44324d7fc2d1cffa551b72309c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a> from explicit RGB values.  <br /></td></tr>
 <tr class="memitem:af962ea76998c8e8bcc8d7fd698a9fbeb" id="r_af962ea76998c8e8bcc8d7fd698a9fbeb"><td class="memItemLeft">static <a class="el" href="struct_color.html">Color</a>&#160;</td><td class="memItemRight"><a class="el" href="#af962ea76998c8e8bcc8d7fd698a9fbeb">hexToRgb</a> (std::string hex)</td></tr>
@@ -132,7 +144,41 @@ Public Attributes</h2></td></tr>
 <p>Values are stored in 8-bit channels (0..255). </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="afbf2d7a656ee2711ad9ab14defae88dd" name="afbf2d7a656ee2711ad9ab14defae88dd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afbf2d7a656ee2711ad9ab14defae88dd">&#9670;&#160;</a></span>getColor() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#afbf2d7a656ee2711ad9ab14defae88dd">&#9670;&#160;</a></span>getColor() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_color.html">Color</a> Color::getColor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9">ColorCode</a></td>          <td class="paramname"><span class="paramname"><em>code</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert a predefined <a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9" title="Predefined color identifiers.">ColorCode</a> to an RGB <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a>. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">code</td><td>Predefined color identifier. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>RGB <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a> corresponding to the code. </dd></dl>
+
+</div>
+</div>
+<a id="afbf2d7a656ee2711ad9ab14defae88dd" name="afbf2d7a656ee2711ad9ab14defae88dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afbf2d7a656ee2711ad9ab14defae88dd">&#9670;&#160;</a></span>getColor() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -166,7 +212,7 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <a id="a8548ec44324d7fc2d1cffa551b72309c" name="a8548ec44324d7fc2d1cffa551b72309c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8548ec44324d7fc2d1cffa551b72309c">&#9670;&#160;</a></span>getColor() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8548ec44324d7fc2d1cffa551b72309c">&#9670;&#160;</a></span>getColor() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -210,8 +256,89 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a8548ec44324d7fc2d1cffa551b72309c" name="a8548ec44324d7fc2d1cffa551b72309c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8548ec44324d7fc2d1cffa551b72309c">&#9670;&#160;</a></span>getColor() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_color.html">Color</a> Color::getColor </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>r</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>g</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Construct a <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a> from explicit RGB values. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname"><a class="el" href="#aecbc1a4121c21990512e7c10544d6ece" title="Red channel (0..255).">r</a></td><td>Red channel (0..255). </td></tr>
+    <tr><td class="paramname"><a class="el" href="#a23331f00b02491a901873b5085461d99" title="Green channel (0..255).">g</a></td><td>Green channel (0..255). </td></tr>
+    <tr><td class="paramname"><a class="el" href="#a78ede410fb277ade36fbb157f0235d6f" title="Blue channel (0..255).">b</a></td><td>Blue channel (0..255). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a> instance with the given channels. </dd></dl>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_led_control_2main_8cpp-example.html#a12">LedControl/main.cpp</a>.</dd>
+</dl>
+
+</div>
+</div>
 <a id="af99120037965c3c2add751e282013fd8" name="af99120037965c3c2add751e282013fd8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af99120037965c3c2add751e282013fd8">&#9670;&#160;</a></span>getColorName()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af99120037965c3c2add751e282013fd8">&#9670;&#160;</a></span>getColorName() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Color::getColorName </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9">ColorCode</a></td>          <td class="paramname"><span class="paramname"><em>code</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Get a human-readable name for a color code. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">code</td><td>Predefined color identifier. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd><a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a> name (e.g., "COLOR_BLACK"). </dd></dl>
+
+</div>
+</div>
+<a id="af99120037965c3c2add751e282013fd8" name="af99120037965c3c2add751e282013fd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af99120037965c3c2add751e282013fd8">&#9670;&#160;</a></span>getColorName() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -245,7 +372,42 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <a id="ae50f21eff7c97fbb7249cbcc252b8b91" name="ae50f21eff7c97fbb7249cbcc252b8b91"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae50f21eff7c97fbb7249cbcc252b8b91">&#9670;&#160;</a></span>getLEDColor()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ae50f21eff7c97fbb7249cbcc252b8b91">&#9670;&#160;</a></span>getLEDColor() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_color.html">Color</a> Color::getLEDColor </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9">ColorCode</a></td>          <td class="paramname"><span class="paramname"><em>code</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert a <a class="el" href="group__doly__sdk__common.html#ga728b1ab015aa05cbb32cd286819130b9" title="Predefined color identifiers.">ColorCode</a> to the closest LED-safe color tone. </p>
+<p>Some LED hardware has limited color gamut and brightness curves. This function returns a color tone tuned for the LEDs.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">code</td><td>Predefined color identifier. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>RGB <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a> best suited for LED output. </dd></dl>
+
+</div>
+</div>
+<a id="ae50f21eff7c97fbb7249cbcc252b8b91" name="ae50f21eff7c97fbb7249cbcc252b8b91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae50f21eff7c97fbb7249cbcc252b8b91">&#9670;&#160;</a></span>getLEDColor() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -280,7 +442,46 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <a id="af962ea76998c8e8bcc8d7fd698a9fbeb" name="af962ea76998c8e8bcc8d7fd698a9fbeb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af962ea76998c8e8bcc8d7fd698a9fbeb">&#9670;&#160;</a></span>hexToRgb()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af962ea76998c8e8bcc8d7fd698a9fbeb">&#9670;&#160;</a></span>hexToRgb() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="struct_color.html">Color</a> Color::hexToRgb </td>
+          <td>(</td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>hex</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert a hex color string to RGB. </p>
+<p>Typical supported formats are implementation-defined, but commonly include:</p><ul>
+<li><span class="tt">"#RRGGBB"</span></li>
+<li><span class="tt">"RRGGBB"</span></li>
+</ul>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">hex</td><td>Hex string. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>Parsed <a class="el" href="struct_color.html" title="Simple 8-bit RGB color container and conversion helpers.">Color</a>.</dd></dl>
+<dl class="section note"><dt>Note</dt><dd>Behavior on invalid input is implementation-defined. </dd></dl>
+
+</div>
+</div>
+<a id="af962ea76998c8e8bcc8d7fd698a9fbeb" name="af962ea76998c8e8bcc8d7fd698a9fbeb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af962ea76998c8e8bcc8d7fd698a9fbeb">&#9670;&#160;</a></span>hexToRgb() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -319,7 +520,36 @@ Public Attributes</h2></td></tr>
 </div>
 </div>
 <a id="acc9adce01c94009aabc26477810dc4dc" name="acc9adce01c94009aabc26477810dc4dc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acc9adce01c94009aabc26477810dc4dc">&#9670;&#160;</a></span>toString()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#acc9adce01c94009aabc26477810dc4dc">&#9670;&#160;</a></span>toString() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string Color::toString </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Convert this color to a human-readable string. </p>
+<p>Example output: <span class="tt"><a class="el" href="#aecbc1a4121c21990512e7c10544d6ece" title="Red channel (0..255).">r</a>[10] <a class="el" href="#a23331f00b02491a901873b5085461d99" title="Green channel (0..255).">g</a>[20] <a class="el" href="#a78ede410fb277ade36fbb157f0235d6f" title="Blue channel (0..255).">b</a>[30]</span></p>
+<dl class="section return"><dt>Returns</dt><dd>String representation of the color. </dd></dl>
+
+</div>
+</div>
+<a id="acc9adce01c94009aabc26477810dc4dc" name="acc9adce01c94009aabc26477810dc4dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc9adce01c94009aabc26477810dc4dc">&#9670;&#160;</a></span>toString() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -396,8 +626,9 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this struct was generated from the following file:<ul>
-<li>modules/headers/<a class="el" href="_color_8h_source.html">Color.h</a></li>
+<hr/>The documentation for this struct was generated from the following files:<ul>
+<li>modules/headers/<a class="el" href="source_2modules_2headers_2_color_8h_source.html">Color.h</a></li>
+<li>D:/projects/Doly_CE/Visual/Doxygen/examples/cpp/include/<a class="el" href="examples_2cpp_2include_2_color_8h_source.html">Color.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

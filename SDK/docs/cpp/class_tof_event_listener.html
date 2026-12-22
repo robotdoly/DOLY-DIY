@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -98,10 +98,15 @@ $(function(){initNavTree('class_tof_event_listener.html','','class_tof_event_lis
 <p>Observer interface for receiving ToF gesture and threshold events.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="_tof_event_listener_8h_source.html">TofEventListener.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="source_2modules_2headers_2_tof_event_listener_8h_source.html">TofEventListener.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a43638595a45c802a1f6cf70ddde355f2" id="r_a43638595a45c802a1f6cf70ddde355f2"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a43638595a45c802a1f6cf70ddde355f2">~TofEventListener</a> ()=default</td></tr>
+<tr class="memitem:ad716fa2d449c8b568159cbd102f61dfb" id="r_ad716fa2d449c8b568159cbd102f61dfb"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad716fa2d449c8b568159cbd102f61dfb">onProximityGesture</a> (<a class="el" href="struct_tof_gesture.html">TofGesture</a> left, <a class="el" href="struct_tof_gesture.html">TofGesture</a> right)</td></tr>
+<tr class="memdesc:ad716fa2d449c8b568159cbd102f61dfb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a proximity gesture is detected.  <br /></td></tr>
+<tr class="memitem:a0a9c0fe2b655cb9de07a653ac44e6d14" id="r_a0a9c0fe2b655cb9de07a653ac44e6d14"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a0a9c0fe2b655cb9de07a653ac44e6d14">onProximityThreshold</a> (<a class="el" href="struct_tof_data.html">TofData</a> left, <a class="el" href="struct_tof_data.html">TofData</a> right)</td></tr>
+<tr class="memdesc:a0a9c0fe2b655cb9de07a653ac44e6d14"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when proximity threshold is reached (if enabled).  <br /></td></tr>
 <tr class="memitem:a43638595a45c802a1f6cf70ddde355f2" id="r_a43638595a45c802a1f6cf70ddde355f2"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a43638595a45c802a1f6cf70ddde355f2">~TofEventListener</a> ()=default</td></tr>
 <tr class="memitem:ad716fa2d449c8b568159cbd102f61dfb" id="r_ad716fa2d449c8b568159cbd102f61dfb"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#ad716fa2d449c8b568159cbd102f61dfb">onProximityGesture</a> (<a class="el" href="struct_tof_gesture.html">TofGesture</a> left, <a class="el" href="struct_tof_gesture.html">TofGesture</a> right)</td></tr>
 <tr class="memdesc:ad716fa2d449c8b568159cbd102f61dfb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a proximity gesture is detected.  <br /></td></tr>
@@ -114,7 +119,32 @@ Public Member Functions</h2></td></tr>
 <dl class="section warning"><dt>Warning</dt><dd>Do not destroy a listener object while it is registered. </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a43638595a45c802a1f6cf70ddde355f2" name="a43638595a45c802a1f6cf70ddde355f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a43638595a45c802a1f6cf70ddde355f2">&#9670;&#160;</a></span>~TofEventListener()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a43638595a45c802a1f6cf70ddde355f2">&#9670;&#160;</a></span>~TofEventListener() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual TofEventListener::~TofEventListener </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a43638595a45c802a1f6cf70ddde355f2" name="a43638595a45c802a1f6cf70ddde355f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43638595a45c802a1f6cf70ddde355f2">&#9670;&#160;</a></span>~TofEventListener() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -140,7 +170,45 @@ Public Member Functions</h2></td></tr>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="ad716fa2d449c8b568159cbd102f61dfb" name="ad716fa2d449c8b568159cbd102f61dfb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad716fa2d449c8b568159cbd102f61dfb">&#9670;&#160;</a></span>onProximityGesture()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad716fa2d449c8b568159cbd102f61dfb">&#9670;&#160;</a></span>onProximityGesture() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void TofEventListener::onProximityGesture </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tof_gesture.html">TofGesture</a></td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_tof_gesture.html">TofGesture</a></td>          <td class="paramname"><span class="paramname"><em>right</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a proximity gesture is detected. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">left</td><td>Gesture result for the left sensor. </td></tr>
+    <tr><td class="paramname">right</td><td>Gesture result for the right sensor. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad716fa2d449c8b568159cbd102f61dfb" name="ad716fa2d449c8b568159cbd102f61dfb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad716fa2d449c8b568159cbd102f61dfb">&#9670;&#160;</a></span>onProximityGesture() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -178,7 +246,7 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a0a9c0fe2b655cb9de07a653ac44e6d14" name="a0a9c0fe2b655cb9de07a653ac44e6d14"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0a9c0fe2b655cb9de07a653ac44e6d14">&#9670;&#160;</a></span>onProximityThreshold()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a9c0fe2b655cb9de07a653ac44e6d14">&#9670;&#160;</a></span>onProximityThreshold() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215,8 +283,47 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following file:<ul>
-<li>modules/headers/<a class="el" href="_tof_event_listener_8h_source.html">TofEventListener.h</a></li>
+<a id="a0a9c0fe2b655cb9de07a653ac44e6d14" name="a0a9c0fe2b655cb9de07a653ac44e6d14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0a9c0fe2b655cb9de07a653ac44e6d14">&#9670;&#160;</a></span>onProximityThreshold() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void TofEventListener::onProximityThreshold </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_tof_data.html">TofData</a></td>          <td class="paramname"><span class="paramname"><em>left</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="struct_tof_data.html">TofData</a></td>          <td class="paramname"><span class="paramname"><em>right</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when proximity threshold is reached (if enabled). </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">left</td><td>Latest left sensor data. </td></tr>
+    <tr><td class="paramname">right</td><td>Latest right sensor data. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following files:<ul>
+<li>modules/headers/<a class="el" href="source_2modules_2headers_2_tof_event_listener_8h_source.html">TofEventListener.h</a></li>
+<li>D:/projects/Doly_CE/Visual/Doxygen/examples/cpp/include/<a class="el" href="examples_2cpp_2include_2_tof_event_listener_8h_source.html">TofEventListener.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

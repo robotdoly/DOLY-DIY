@@ -13,7 +13,7 @@ var searchData=
   ['cheerful_10',['CHEERFUL',['../namespace_eye_expressions.html#a497a70d1aa3f4312517783403324bf22',1,'EyeExpressions']]],
   ['color12bit_11',['color12Bit',['../class_v_content.html#a8f90edf96a1d69fb6a598040cc2ad0f7',1,'VContent']]],
   ['color_5fchange_12',['COLOR_CHANGE',['../namespace_eye_expressions.html#a44f389e3642c80b3d7f852cba62d3efd',1,'EyeExpressions']]],
-  ['colour_5fgains_13',['colour_gains',['../struct_frame_info.html#a056d968b1766eeaca0267be514d81a72',1,'FrameInfo']]],
+  ['colour_5fgains_13',['colour_gains',['../struct_frame_info.html#a88bdb829e437cf0811b36c49f287cd1e',1,'FrameInfo']]],
   ['concentrate_14',['CONCENTRATE',['../namespace_eye_expressions.html#a19caa7716fe0ffb9e08e7d9d868d6261',1,'EyeExpressions']]],
   ['confused_15',['CONFUSED',['../namespace_eye_expressions.html#a0341a61d2739aaef213ab9a6a25d2ba2',1,'EyeExpressions']]],
   ['contrast_16',['contrast',['../class_options.html#a297e2410fc74396afd61bc6cc5c79385',1,'Options']]],

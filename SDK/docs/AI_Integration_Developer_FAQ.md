@@ -205,7 +205,7 @@ The current Doly bus map is:
 
 | Linux I2C bus | Doly devices | I2C address |
 |---|---|---|
-| `/dev/i2c-6` | 2 × ST VL6180X Time-of-Flight sensors | `0x29` and `0x30` after initialization |
+| `/dev/i2c-6` | 2 × ST VL6180 Time-of-Flight sensors | `0x29` and `0x30` after initialization |
 | `/dev/i2c-6` | User / Qwiic I2C expansion | Address depends on the connected device |
 | `/dev/i2c-3` | NXP PCA9535 GPIO expander | `0x20` |
 | `/dev/i2c-3` | NXP PCA9685 PWM controller | `0x40` |
@@ -217,7 +217,7 @@ The current Doly bus map is:
 
 For custom I2C sensors or other expansion hardware, **`/dev/i2c-6` is the intended user-accessible I2C/Qwiic bus**. Developers should make sure that a new device does not conflict with an address already used on that bus.
 
-The two VL6180X ToF sensors have the same default I2C address (`0x29`). During Doly initialization, one sensor is reassigned to `0x30` so that both sensors can operate on the same I2C bus.
+The two VL6180 ToF sensors have the same default I2C address (`0x29`). During Doly initialization, one sensor is reassigned to `0x30` so that both sensors can operate on the same I2C bus.
 
 The other I2C buses are used by Doly's internal hardware. In particular, `/dev/i2c-0` is used for camera control by the Raspberry Pi camera/GPU subsystem and should not be treated as the normal user expansion bus.
 
@@ -226,7 +226,7 @@ Hardware references:
 - [Doly Main Board BOM](https://github.com/robotdoly/DOLY-DIY/blob/main/Electronics/BOM/BOM_MainBoard.csv)
 - [Doly Main Board schematic](https://github.com/robotdoly/DOLY-DIY/blob/main/Electronics/Schematic/Schematic_MainBoard.pdf)
 - [Doly IO schematic](https://github.com/robotdoly/DOLY-DIY/blob/main/Electronics/Schematic/Schematic_IO.pdf)
-- [ST VL6180X](https://www.st.com/en/imaging-and-photonics-solutions/vl6180x.html)
+- [ST VL6180](https://www.st.com/en/imaging-and-photonics-solutions/vl6180.html)
 - [NXP PCA9535](https://www.nxp.com/products/interfaces/ic-spi-i3c-interface-devices/general-purpose-i-o-gpio/16-bit-ic-bus-and-smbus-low-power-i-o-port-with-interrupt:PCA9535_PCA9535C)
 - [NXP PCA9685](https://www.nxp.com/products/power-drivers/lighting-driver-and-controller-ics/led-drivers/16-channel-12-bit-pwm-fm-plus-ic-bus-led-driver:PCA9685)
 - [Texas Instruments INA219](https://www.ti.com/product/INA219)

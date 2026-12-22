@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -111,6 +111,18 @@ Classes</h2></td></tr>
 Enumerations</h2></td></tr>
 <tr class="memitem:ga0c79e631b044bfccaf8d0308a069f5d9" id="r_ga0c79e631b044bfccaf8d0308a069f5d9"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga0c79e631b044bfccaf8d0308a069f5d9">LcdColorDepth</a> : uint32_t { <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e">LcdColorDepth::L12BIT</a> = 0x03
 , <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697">LcdColorDepth::L18BIT</a> = 0x06
+, <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e">LcdColorDepth::L12BIT</a> = 0x03
+, <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697">LcdColorDepth::L18BIT</a> = 0x06
+ }</td></tr>
+<tr class="memdesc:ga0c79e631b044bfccaf8d0308a069f5d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD pixel color depth / bus format selection.  <a href="#ga0c79e631b044bfccaf8d0308a069f5d9">More...</a><br /></td></tr>
+<tr class="memitem:ga49a77a23c7a7b48518f2b4a85e34f111" id="r_ga49a77a23c7a7b48518f2b4a85e34f111"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#ga49a77a23c7a7b48518f2b4a85e34f111">LcdSide</a> : uint8_t { <a class="el" href="#gga49a77a23c7a7b48518f2b4a85e34f111adb45120aafd37a973140edee24708065">LEFT</a>
+, <a class="el" href="#gga49a77a23c7a7b48518f2b4a85e34f111aec8379af7490bb9eaaf579cf17876f38">RIGHT</a>
+ }</td></tr>
+<tr class="memdesc:ga49a77a23c7a7b48518f2b4a85e34f111"><td class="mdescLeft">&#160;</td><td class="mdescRight">Which LCD panel to address.  <a href="#ga49a77a23c7a7b48518f2b4a85e34f111">More...</a><br /></td></tr>
+<tr class="memitem:ga0c79e631b044bfccaf8d0308a069f5d9" id="r_ga0c79e631b044bfccaf8d0308a069f5d9"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#ga0c79e631b044bfccaf8d0308a069f5d9">LcdColorDepth</a> : uint32_t { <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e">LcdColorDepth::L12BIT</a> = 0x03
+, <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697">LcdColorDepth::L18BIT</a> = 0x06
+, <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e">LcdColorDepth::L12BIT</a> = 0x03
+, <a class="el" href="#gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697">LcdColorDepth::L18BIT</a> = 0x06
  }</td></tr>
 <tr class="memdesc:ga0c79e631b044bfccaf8d0308a069f5d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD pixel color depth / bus format selection.  <a href="#ga0c79e631b044bfccaf8d0308a069f5d9">More...</a><br /></td></tr>
 <tr class="memitem:ga49a77a23c7a7b48518f2b4a85e34f111" id="r_ga49a77a23c7a7b48518f2b4a85e34f111"><td class="memItemLeft">enum &#160;</td><td class="memItemRight"><a class="el" href="#ga49a77a23c7a7b48518f2b4a85e34f111">LcdSide</a> : uint8_t { <a class="el" href="#gga49a77a23c7a7b48518f2b4a85e34f111adb45120aafd37a973140edee24708065">LEFT</a>
@@ -120,10 +132,11 @@ Enumerations</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Doly LCD control API (Low-level). </p>
+<p>Low-level LCD control API.</p>
 <p>LCD display control module.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="ga0c79e631b044bfccaf8d0308a069f5d9" name="ga0c79e631b044bfccaf8d0308a069f5d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0c79e631b044bfccaf8d0308a069f5d9">&#9670;&#160;</a></span>LcdColorDepth</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0c79e631b044bfccaf8d0308a069f5d9">&#9670;&#160;</a></span>LcdColorDepth <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148,12 +161,72 @@ Enumerations</h2></td></tr>
 </td></tr>
 <tr><td class="fieldname"><a id="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697" name="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697"></a>L18BIT&#160;</td><td class="fielddoc"><p>18-bit color depth (packed). </p>
 </td></tr>
+<tr><td class="fieldname"><a id="gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e" name="gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e"></a>L12BIT&#160;</td><td class="fielddoc"><p>12-bit color depth (packed). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697" name="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697"></a>L18BIT&#160;</td><td class="fielddoc"><p>18-bit color depth (packed). </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="ga0c79e631b044bfccaf8d0308a069f5d9" name="ga0c79e631b044bfccaf8d0308a069f5d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0c79e631b044bfccaf8d0308a069f5d9">&#9670;&#160;</a></span>LcdColorDepth <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ga0c79e631b044bfccaf8d0308a069f5d9">LcdColorDepth</a> : uint32_t</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>LCD pixel color depth / bus format selection. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e" name="gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e"></a>L12BIT&#160;</td><td class="fielddoc"><p>12-bit color depth (packed). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697" name="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697"></a>L18BIT&#160;</td><td class="fielddoc"><p>18-bit color depth (packed). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e" name="gga0c79e631b044bfccaf8d0308a069f5d9ae2aed5c0f730df57f9e284c5cd621d0e"></a>L12BIT&#160;</td><td class="fielddoc"><p>12-bit color depth (packed). </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697" name="gga0c79e631b044bfccaf8d0308a069f5d9a15cba82fa79b050cae060379ea125697"></a>L18BIT&#160;</td><td class="fielddoc"><p>18-bit color depth (packed). </p>
+</td></tr>
+</table>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_lcd_control_2main_8cpp-example.html#_a8">LcdControl/main.cpp</a>.</dd>
+</dl>
+
+</div>
+</div>
+<a id="ga49a77a23c7a7b48518f2b4a85e34f111" name="ga49a77a23c7a7b48518f2b4a85e34f111"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga49a77a23c7a7b48518f2b4a85e34f111">&#9670;&#160;</a></span>LcdSide <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="#ga49a77a23c7a7b48518f2b4a85e34f111">LcdSide</a> : uint8_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Which LCD panel to address. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga49a77a23c7a7b48518f2b4a85e34f111adb45120aafd37a973140edee24708065" name="gga49a77a23c7a7b48518f2b4a85e34f111adb45120aafd37a973140edee24708065"></a>LEFT&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="gga49a77a23c7a7b48518f2b4a85e34f111aec8379af7490bb9eaaf579cf17876f38" name="gga49a77a23c7a7b48518f2b4a85e34f111aec8379af7490bb9eaaf579cf17876f38"></a>RIGHT&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
 </div>
 </div>
 <a id="ga49a77a23c7a7b48518f2b4a85e34f111" name="ga49a77a23c7a7b48518f2b4a85e34f111"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga49a77a23c7a7b48518f2b4a85e34f111">&#9670;&#160;</a></span>LcdSide</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga49a77a23c7a7b48518f2b4a85e34f111">&#9670;&#160;</a></span>LcdSide <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

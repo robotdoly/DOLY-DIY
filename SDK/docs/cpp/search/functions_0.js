@@ -19,6 +19,6 @@ var searchData=
   ['addlistenerontouch_16',['AddListenerOnTouch',['../namespace_touch_event.html#a1c37b2080eabf1c63d26b820ef553b17',1,'TouchEvent']]],
   ['addlistenerontouchactivity_17',['AddListenerOnTouchActivity',['../namespace_touch_event.html#a1f4fa72309daf8dc43fd370b399d568e',1,'TouchEvent']]],
   ['addlistenerupdateevent_18',['AddListenerUpdateEvent',['../namespace_imu_event.html#a721d655784af9ac28691abe2ef7ab240',1,'ImuEvent']]],
-  ['applyroisettings_19',['ApplyRoiSettings',['../class_libcamera_app.html#a3969b18170b1043233156af8876de338',1,'LibcameraApp']]],
-  ['applyzoomoptions_20',['ApplyZoomOptions',['../class_pi_camera.html#a6d8dad43d4f7eb16f4df5cd1f8662562',1,'PiCamera']]]
+  ['applyroisettings_19',['ApplyRoiSettings',['../class_libcamera_app.html#a3969b18170b1043233156af8876de338',1,'LibcameraApp::ApplyRoiSettings()'],['../class_libcamera_app.html#a3969b18170b1043233156af8876de338',1,'LibcameraApp::ApplyRoiSettings()']]],
+  ['applyzoomoptions_20',['ApplyZoomOptions',['../class_pi_camera.html#a6d8dad43d4f7eb16f4df5cd1f8662562',1,'PiCamera::ApplyZoomOptions()'],['../class_pi_camera.html#a6d8dad43d4f7eb16f4df5cd1f8662562',1,'PiCamera::ApplyZoomOptions()']]]
 ];

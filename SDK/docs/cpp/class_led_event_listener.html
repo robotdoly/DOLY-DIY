@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -98,7 +98,7 @@ $(function(){initNavTree('class_led_event_listener.html','','class_led_event_lis
 <p>Observer interface for receiving LED completion and error events.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="_led_event_listener_8h_source.html">LedEventListener.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="source_2modules_2headers_2_led_event_listener_8h_source.html">LedEventListener.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
@@ -109,6 +109,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a61fee6a9ab44e4cae6773aff067a521e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an activity fails or is aborted.  <br /></td></tr>
 <tr class="memitem:a5b8d2264bb7cf3812b9c4590846e1877" id="r_a5b8d2264bb7cf3812b9c4590846e1877"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a5b8d2264bb7cf3812b9c4590846e1877">onLedAnimationComplete</a> (uint16_t id)</td></tr>
 <tr class="memitem:a03dfccb69319fb989581204498f0f0ff" id="r_a03dfccb69319fb989581204498f0f0ff"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a03dfccb69319fb989581204498f0f0ff">onLedAnimationError</a> (uint16_t id, <a class="el" href="group__doly__ledcontrol.html#ga3ef6c2452012721d580de0990a0f8303">LedErrorType</a> type)</td></tr>
+<tr class="memitem:a8ef4a5b516c1b9abe277e0f89f1030a9" id="r_a8ef4a5b516c1b9abe277e0f89f1030a9"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a8ef4a5b516c1b9abe277e0f89f1030a9">~LedEventListener</a> ()=default</td></tr>
+<tr class="memitem:a809eea0dd62d326dcb9f00f63872e885" id="r_a809eea0dd62d326dcb9f00f63872e885"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a809eea0dd62d326dcb9f00f63872e885">onLedComplete</a> (uint16_t id, <a class="el" href="group__doly__ledcontrol.html#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a> side)</td></tr>
+<tr class="memdesc:a809eea0dd62d326dcb9f00f63872e885"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an activity completes.  <br /></td></tr>
+<tr class="memitem:a61fee6a9ab44e4cae6773aff067a521e" id="r_a61fee6a9ab44e4cae6773aff067a521e"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a61fee6a9ab44e4cae6773aff067a521e">onLedError</a> (uint16_t id, <a class="el" href="group__doly__ledcontrol.html#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a> side, <a class="el" href="group__doly__ledcontrol.html#ga3ef6c2452012721d580de0990a0f8303">LedErrorType</a> type)</td></tr>
+<tr class="memdesc:a61fee6a9ab44e4cae6773aff067a521e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when an activity fails or is aborted.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Observer interface for receiving LED completion and error events. </p>
@@ -116,7 +121,32 @@ Public Member Functions</h2></td></tr>
 <dl class="section warning"><dt>Warning</dt><dd>Do not destroy a listener object while it is registered. </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a8ef4a5b516c1b9abe277e0f89f1030a9" name="a8ef4a5b516c1b9abe277e0f89f1030a9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8ef4a5b516c1b9abe277e0f89f1030a9">&#9670;&#160;</a></span>~LedEventListener()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ef4a5b516c1b9abe277e0f89f1030a9">&#9670;&#160;</a></span>~LedEventListener() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual LedEventListener::~LedEventListener </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8ef4a5b516c1b9abe277e0f89f1030a9" name="a8ef4a5b516c1b9abe277e0f89f1030a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ef4a5b516c1b9abe277e0f89f1030a9">&#9670;&#160;</a></span>~LedEventListener() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -196,7 +226,45 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a809eea0dd62d326dcb9f00f63872e885" name="a809eea0dd62d326dcb9f00f63872e885"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a809eea0dd62d326dcb9f00f63872e885">&#9670;&#160;</a></span>onLedComplete()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a809eea0dd62d326dcb9f00f63872e885">&#9670;&#160;</a></span>onLedComplete() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void LedEventListener::onLedComplete </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__doly__ledcontrol.html#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a></td>          <td class="paramname"><span class="paramname"><em>side</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when an activity completes. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>Activity identifier passed to <a class="el" href="namespace_led_control.html#aafe769de374961b8563a3add5e6b633b" title="Set a LED activity to be processed asynchronously.">LedControl::processActivity()</a>. </td></tr>
+    <tr><td class="paramname">side</td><td>LED side associated with the completion. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a809eea0dd62d326dcb9f00f63872e885" name="a809eea0dd62d326dcb9f00f63872e885"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a809eea0dd62d326dcb9f00f63872e885">&#9670;&#160;</a></span>onLedComplete() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -234,7 +302,7 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a61fee6a9ab44e4cae6773aff067a521e" name="a61fee6a9ab44e4cae6773aff067a521e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a61fee6a9ab44e4cae6773aff067a521e">&#9670;&#160;</a></span>onLedError()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a61fee6a9ab44e4cae6773aff067a521e">&#9670;&#160;</a></span>onLedError() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -277,8 +345,53 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following file:<ul>
-<li>modules/headers/<a class="el" href="_led_event_listener_8h_source.html">LedEventListener.h</a></li>
+<a id="a61fee6a9ab44e4cae6773aff067a521e" name="a61fee6a9ab44e4cae6773aff067a521e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61fee6a9ab44e4cae6773aff067a521e">&#9670;&#160;</a></span>onLedError() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void LedEventListener::onLedError </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__doly__ledcontrol.html#ga889a635ae84c20461ac4c52b849b47d3">LedSide</a></td>          <td class="paramname"><span class="paramname"><em>side</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__doly__ledcontrol.html#ga3ef6c2452012721d580de0990a0f8303">LedErrorType</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when an activity fails or is aborted. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">id</td><td>Activity identifier passed to <a class="el" href="namespace_led_control.html#aafe769de374961b8563a3add5e6b633b" title="Set a LED activity to be processed asynchronously.">LedControl::processActivity()</a>. </td></tr>
+    <tr><td class="paramname">side</td><td>LED side associated with the error. </td></tr>
+    <tr><td class="paramname">type</td><td>Error type. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following files:<ul>
+<li>modules/headers/<a class="el" href="source_2modules_2headers_2_led_event_listener_8h_source.html">LedEventListener.h</a></li>
+<li>D:/projects/Doly_CE/Visual/Doxygen/examples/cpp/include/<a class="el" href="examples_2cpp_2include_2_led_event_listener_8h_source.html">LedEventListener.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->

@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -100,8 +100,10 @@ $(function(){initNavTree('group__doly__servocontrol.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-files" class="groupheader"><a id="files" name="files"></a>
 Files</h2></td></tr>
-<tr class="memitem:ServoControl_2Eh" id="r_ServoControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="_servo_control_8h.html">ServoControl.h</a></td></tr>
-<tr class="memdesc:_servo_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly servo control. <br /></td></tr>
+<tr class="memitem:ServoControl_2Eh" id="r_ServoControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="source_2modules_2headers_2_servo_control_8h.html">ServoControl.h</a></td></tr>
+<tr class="memdesc:source_2modules_2headers_2_servo_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly servo control. <br /></td></tr>
+<tr class="memitem:ServoControl_2Eh" id="r_ServoControl_2Eh"><td class="memItemLeft">file &#160;</td><td class="memItemRight"><a class="el" href="examples_2cpp_2include_2_servo_control_8h.html">ServoControl.h</a></td></tr>
+<tr class="memdesc:examples_2cpp_2include_2_servo_control_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Public API for Doly servo control. <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
@@ -112,6 +114,14 @@ Classes</h2></td></tr>
 Enumerations</h2></td></tr>
 <tr class="memitem:gafc52a755359188c6349f7b93c56046a5" id="r_gafc52a755359188c6349f7b93c56046a5"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#gafc52a755359188c6349f7b93c56046a5">ServoId</a> { <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2">ServoId::SERVO_0</a>
 , <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af">ServoId::SERVO_1</a>
+, <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2">ServoId::SERVO_0</a>
+, <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af">ServoId::SERVO_1</a>
+ }</td></tr>
+<tr class="memdesc:gafc52a755359188c6349f7b93c56046a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Servo channel identifiers.  <a href="#gafc52a755359188c6349f7b93c56046a5">More...</a><br /></td></tr>
+<tr class="memitem:gafc52a755359188c6349f7b93c56046a5" id="r_gafc52a755359188c6349f7b93c56046a5"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#gafc52a755359188c6349f7b93c56046a5">ServoId</a> { <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2">ServoId::SERVO_0</a>
+, <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af">ServoId::SERVO_1</a>
+, <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2">ServoId::SERVO_0</a>
+, <a class="el" href="#ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af">ServoId::SERVO_1</a>
  }</td></tr>
 <tr class="memdesc:gafc52a755359188c6349f7b93c56046a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Servo channel identifiers.  <a href="#gafc52a755359188c6349f7b93c56046a5">More...</a><br /></td></tr>
 </table>
@@ -120,7 +130,7 @@ Enumerations</h2></td></tr>
 <p>Servo control module.</p>
 </div><a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
 <a id="gafc52a755359188c6349f7b93c56046a5" name="gafc52a755359188c6349f7b93c56046a5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafc52a755359188c6349f7b93c56046a5">&#9670;&#160;</a></span>ServoId</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafc52a755359188c6349f7b93c56046a5">&#9670;&#160;</a></span>ServoId <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -143,7 +153,41 @@ Enumerations</h2></td></tr>
 <table class="fieldtable">
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2" name="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2"></a>SERVO_0&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af" name="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af"></a>SERVO_1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2" name="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2"></a>SERVO_0&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af" name="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af"></a>SERVO_1&#160;</td><td class="fielddoc"></td></tr>
 </table>
+
+</div>
+</div>
+<a id="gafc52a755359188c6349f7b93c56046a5" name="gafc52a755359188c6349f7b93c56046a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafc52a755359188c6349f7b93c56046a5">&#9670;&#160;</a></span>ServoId <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#gafc52a755359188c6349f7b93c56046a5">ServoId</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Servo channel identifiers. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2" name="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2"></a>SERVO_0&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af" name="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af"></a>SERVO_1&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2" name="ggafc52a755359188c6349f7b93c56046a5af8be2fd114d5d99911043f390b932ff2"></a>SERVO_0&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af" name="ggafc52a755359188c6349f7b93c56046a5a47c969bfa4a5f127cd2411082e6be5af"></a>SERVO_1&#160;</td><td class="fielddoc"></td></tr>
+</table>
+<dl class="section examples"><dt>Examples</dt><dd><a class="el" href="_servo_control_2main_8cpp-example.html#_a1">ServoControl/main.cpp</a>.</dd>
+</dl>
 
 </div>
 </div>

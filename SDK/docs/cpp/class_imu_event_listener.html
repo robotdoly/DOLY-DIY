@@ -29,7 +29,7 @@
  <tr id="projectrow">
   <td id="projectlogo"><img alt="Logo" src="doly-logo-v2_48h.png"/></td>
   <td id="projectalign">
-   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.01</span>
+   <div id="projectname">Doly C++ SDK<span id="projectnumber">&#160;v1.02</span>
    </div>
   </td>
  </tr>
@@ -98,10 +98,15 @@ $(function(){initNavTree('class_imu_event_listener.html','','class_imu_event_lis
 <p>Observer interface for receiving IMU events.  
  <a href="#details">More...</a></p>
 
-<p><code>#include &lt;<a class="el" href="_imu_event_listener_8h_source.html">ImuEventListener.h</a>&gt;</code></p>
+<p><code>#include &lt;<a class="el" href="source_2modules_2headers_2_imu_event_listener_8h_source.html">ImuEventListener.h</a>&gt;</code></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
+<tr class="memitem:a6070a2abf6f7cd75f69547eb35ff07b4" id="r_a6070a2abf6f7cd75f69547eb35ff07b4"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a6070a2abf6f7cd75f69547eb35ff07b4">~ImuEventListener</a> ()=default</td></tr>
+<tr class="memitem:a3db7eee56d471b9f4f3724c2cf2141de" id="r_a3db7eee56d471b9f4f3724c2cf2141de"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a3db7eee56d471b9f4f3724c2cf2141de">onImuUpdate</a> (<a class="el" href="struct_imu_data.html">ImuData</a> data)</td></tr>
+<tr class="memdesc:a3db7eee56d471b9f4f3724c2cf2141de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a new IMU sample/update is available.  <br /></td></tr>
+<tr class="memitem:a5c8a2f3c22b7c1198dbe7d78e5c17c9b" id="r_a5c8a2f3c22b7c1198dbe7d78e5c17c9b"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a5c8a2f3c22b7c1198dbe7d78e5c17c9b">onImuGesture</a> (<a class="el" href="group__doly__imucontrol.html#ga8682f3f85d2ba8443c20738680694b9a">ImuGesture</a> type, <a class="el" href="group__doly__imucontrol.html#ga826c304fa96281f2fb0bd79f3c912285">GestureDirection</a> from)</td></tr>
+<tr class="memdesc:a5c8a2f3c22b7c1198dbe7d78e5c17c9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a gesture is detected.  <br /></td></tr>
 <tr class="memitem:a6070a2abf6f7cd75f69547eb35ff07b4" id="r_a6070a2abf6f7cd75f69547eb35ff07b4"><td class="memItemLeft">virtual&#160;</td><td class="memItemRight"><a class="el" href="#a6070a2abf6f7cd75f69547eb35ff07b4">~ImuEventListener</a> ()=default</td></tr>
 <tr class="memitem:a3db7eee56d471b9f4f3724c2cf2141de" id="r_a3db7eee56d471b9f4f3724c2cf2141de"><td class="memItemLeft">virtual void&#160;</td><td class="memItemRight"><a class="el" href="#a3db7eee56d471b9f4f3724c2cf2141de">onImuUpdate</a> (<a class="el" href="struct_imu_data.html">ImuData</a> data)</td></tr>
 <tr class="memdesc:a3db7eee56d471b9f4f3724c2cf2141de"><td class="mdescLeft">&#160;</td><td class="mdescRight">Called when a new IMU sample/update is available.  <br /></td></tr>
@@ -114,7 +119,32 @@ Public Member Functions</h2></td></tr>
 <dl class="section warning"><dt>Warning</dt><dd>Do not destroy a listener object while it is registered. </dd></dl>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a6070a2abf6f7cd75f69547eb35ff07b4" name="a6070a2abf6f7cd75f69547eb35ff07b4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6070a2abf6f7cd75f69547eb35ff07b4">&#9670;&#160;</a></span>~ImuEventListener()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a6070a2abf6f7cd75f69547eb35ff07b4">&#9670;&#160;</a></span>~ImuEventListener() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual ImuEventListener::~ImuEventListener </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span><span class="mlabel default">default</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6070a2abf6f7cd75f69547eb35ff07b4" name="a6070a2abf6f7cd75f69547eb35ff07b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6070a2abf6f7cd75f69547eb35ff07b4">&#9670;&#160;</a></span>~ImuEventListener() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -140,7 +170,45 @@ Public Member Functions</h2></td></tr>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a5c8a2f3c22b7c1198dbe7d78e5c17c9b" name="a5c8a2f3c22b7c1198dbe7d78e5c17c9b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5c8a2f3c22b7c1198dbe7d78e5c17c9b">&#9670;&#160;</a></span>onImuGesture()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c8a2f3c22b7c1198dbe7d78e5c17c9b">&#9670;&#160;</a></span>onImuGesture() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ImuEventListener::onImuGesture </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__doly__imucontrol.html#ga8682f3f85d2ba8443c20738680694b9a">ImuGesture</a></td>          <td class="paramname"><span class="paramname"><em>type</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="group__doly__imucontrol.html#ga826c304fa96281f2fb0bd79f3c912285">GestureDirection</a></td>          <td class="paramname"><span class="paramname"><em>from</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a gesture is detected. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">type</td><td>Detected gesture type. </td></tr>
+    <tr><td class="paramname">from</td><td>Direction associated with the gesture. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a5c8a2f3c22b7c1198dbe7d78e5c17c9b" name="a5c8a2f3c22b7c1198dbe7d78e5c17c9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c8a2f3c22b7c1198dbe7d78e5c17c9b">&#9670;&#160;</a></span>onImuGesture() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -178,7 +246,7 @@ Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="a3db7eee56d471b9f4f3724c2cf2141de" name="a3db7eee56d471b9f4f3724c2cf2141de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3db7eee56d471b9f4f3724c2cf2141de">&#9670;&#160;</a></span>onImuUpdate()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a3db7eee56d471b9f4f3724c2cf2141de">&#9670;&#160;</a></span>onImuUpdate() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -210,8 +278,42 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<hr/>The documentation for this class was generated from the following file:<ul>
-<li>modules/headers/<a class="el" href="_imu_event_listener_8h_source.html">ImuEventListener.h</a></li>
+<a id="a3db7eee56d471b9f4f3724c2cf2141de" name="a3db7eee56d471b9f4f3724c2cf2141de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3db7eee56d471b9f4f3724c2cf2141de">&#9670;&#160;</a></span>onImuUpdate() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void ImuEventListener::onImuUpdate </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="struct_imu_data.html">ImuData</a></td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Called when a new IMU sample/update is available. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">data</td><td>Latest IMU snapshot. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<hr/>The documentation for this class was generated from the following files:<ul>
+<li>modules/headers/<a class="el" href="source_2modules_2headers_2_imu_event_listener_8h_source.html">ImuEventListener.h</a></li>
+<li>D:/projects/Doly_CE/Visual/Doxygen/examples/cpp/include/<a class="el" href="examples_2cpp_2include_2_imu_event_listener_8h_source.html">ImuEventListener.h</a></li>
 </ul>
 </div><!-- contents -->
 </div><!-- doc-content -->
